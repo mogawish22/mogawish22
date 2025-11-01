@@ -7,7 +7,12 @@
   <img src="https://media.giphy.com/media/836HiJc7pgzy8iNXCn/giphy.gif" width="300" />
 
   <p style="font-size:18px; color:#03045e;">
-    🎓 I'm studying <strong>Computer Engineering</strong>.
+    🎓 I'm studying <strong>Computer Engineering</strong>.<br>
+    💻 I’m learning <strong>Java</strong> and <strong>Python</strong>.
+  </p>
+
+  <p>
+    📧 <a href="mailto:mohamedgawish612@gmail.com">mohamedgawish612@gmail.com</a>
   </p>
 </div>
 
