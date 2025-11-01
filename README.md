@@ -8,11 +8,10 @@
 
   <p style="font-size:18px; color:#03045e;">
     🎓 I'm studying <strong>Computer Engineering</strong>.<br>
-    💻 I’m learning <strong>Java</strong> and <strong>Python</strong>.
+    💻 I’m learning <strong>Java</strong>.
   </p>
 
   <p>
     📧 <a href="mailto:mohamedgawish612@gmail.com">mohamedgawish612@gmail.com</a>
   </p>
 </div>
-
