@@ -8,7 +8,7 @@
 
   <p style="font-size:18px; color:#03045e;">
     🎓 I'm studying <strong>Computer Engineering</strong>.<br>
-    💻 I’m learning <strong>Java</strong>.
+  
   </p>
 
   <p>
